@@ -9,14 +9,32 @@
 ## Скриншоты
 
 <p>
-  <img src="01-dictation.png" width="260" alt="Диктовка">
-  <img src="02-audio-import.png" width="260" alt="Распознавание аудио">
-  <img src="03-favorites.png" width="260" alt="Избранное">
+  <img src="screens/Screenshot_20261202-144028_МолвИИ.png" width="250" alt="Полная заметка">
+  <img src="screens/Screenshot_20261202-144046_МолвИИ.png" width="250" alt="Заметка с кратким содержанием">
+  <img src="screens/Screenshot_20261202-144104_МолвИИ.png" width="250" alt="Настройки озвучки">
 </p>
 <p>
-  <img src="04-settings.png" width="260" alt="Настройки озвучки">
-  <img src="05-listening.png" width="260" alt="Прослушивание">
-  <img src="06-summary.png" width="260" alt="Краткое содержание">
+  <img src="screens/Screenshot_20261202-155248_МолвИИ.png" width="250" alt="Распознавание аудиофайла">
+  <img src="screens/Screenshot_20261202-155355_МолвИИ.png" width="250" alt="Результат распознавания">
+  <img src="screens/Screenshot_20261202-155410_МолвИИ.png" width="250" alt="Получение краткого содержания">
+</p>
+<p>
+  <img src="screens/Screenshot_20261202-155417_МолвИИ.png" width="250" alt="Краткое содержание записи">
+  <img src="screens/Screenshot_20261202-161914_МолвИИ.png" width="250" alt="Диктовка длинной заметки">
+  <img src="screens/Screenshot_20261202-162303_МолвИИ.png" width="250" alt="Редактирование заметки">
+</p>
+<p>
+  <img src="screens/Screenshot_20261202-162349_МолвИИ.png" width="250" alt="Прослушивание заметки">
+  <img src="screens/Screenshot_20261202-162359_МолвИИ.png" width="250" alt="Краткое содержание текста">
+  <img src="screens/Screenshot_20261202-162528_МолвИИ.png" width="250" alt="Голосовой ввод">
+</p>
+<p>
+  <img src="screens/Screenshot_20261202-162539_МолвИИ.png" width="250" alt="Текст после диктовки">
+  <img src="screens/Screenshot_20261202-162553_МолвИИ.png" width="250" alt="Сообщение об ошибке API">
+  <img src="screens/Screenshot_20261202-162610_МолвИИ.png" width="250" alt="Заметка с результатом API">
+</p>
+<p>
+  <img src="screens/Screenshot_20261202-162928_МолвИИ.png" width="250" alt="Избранные заметки">
 </p>
 
 Публичное описание проекта. Исходный код хранится в приватном репозитории.
