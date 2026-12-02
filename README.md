@@ -34,7 +34,8 @@
   <img src="screens/Screenshot_20261202-162610_МолвИИ.png" width="250" alt="Заметка с результатом API">
 </p>
 <p>
-  <img src="screens/Screenshot_20261202-162928_МолвИИ.png" width="250" alt="Избранные заметки">
+  <img src="screens/Screenshot_20261202-162928_МолвИИ.png" width="250" alt="Избранные заметки">  
+  <img src="screens/Screenshot_20261202-180011_МолвИИ.png" width="250" alt="Главная">
 </p>
 
 Публичное описание проекта. Исходный код хранится в приватном репозитории.
