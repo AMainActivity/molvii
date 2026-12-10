@@ -6,7 +6,7 @@
 Распознавание речи и синтез голоса выполняются на устройстве, без обращения
 к облачному сервису распознавания.
 
-[скачать с RuStore]([https://example.com](https://www.rustore.ru/catalog/app/ru.molvii))
+[скачать с RuStore](https://www.rustore.ru/catalog/app/ru.molvii)
 
 
 ## Скриншоты
